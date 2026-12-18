@@ -2,7 +2,7 @@
 
 **Desarrollador Fullstack — sistemas web, APIs REST y CI/CD**
 
-📍 Iztapalapa, CDMX · Abierto a remoto y proyectos freelance
+📍 Nezahualcóyotl, EdoMex · Abierto a remoto y proyectos freelance
 
 Ingeniero en TI enfocado en convertir requerimientos en software que funciona: portales, sistemas internos y APIs bien documentadas. He trabajado modernizando sistemas de nómina, validación de identificaciones con OCR y optimización de bases de datos, siempre con código revisado y pipelines que despliegan sin miedo.
 
