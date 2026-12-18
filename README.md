@@ -44,3 +44,4 @@ Ingeniero en TI enfocado en convertir requerimientos en software que funciona: p
 Si tienes un proyecto en mente, escríbeme y te respondo el mismo día.
 
 📧 jesus502david@outlook.com
+Teléfono: 55 8344 1809
