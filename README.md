@@ -25,7 +25,8 @@ Ingeniero en TI enfocado en convertir requerimientos en software que funciona: p
 
 | Proyecto | De qué va |
 | --- | --- |
-| [portfolio](https://codetoon12.github.io/portfolio/) | Este sitio de portafolio: HTML, CSS y JavaScript puros, desplegado con GitHub Pages. |
+| [nexo](https://github.com/CodeToon12/nexo) | Plataforma demo pública: asistente virtual con detección de intención, panel de analítica con gráficas, CRUD de clientes y API REST. Flask + SQLAlchemy, 16 pruebas y despliegue con Docker. |
+| [portfolio](https://codetoon12.github.io/portfolio/) | Este portafolio: HTML, CSS y JavaScript puros con estilo liquid glass y logo de marca propio, desplegado con GitHub Pages. |
 
 ## Experiencia
 
