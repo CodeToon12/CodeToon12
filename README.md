@@ -25,11 +25,7 @@ Ingeniero en TI enfocado en convertir requerimientos en software que funciona: p
 
 | Proyecto | De qué va |
 | --- | --- |
-| [portfolio](https://codetoon12.github.io/portfolio/) | Esta página, hecha a mano con HTML, CSS y JS. |
-| [Ejemplo-CRM](https://github.com/CodeToon12/Ejemplo-CRM) | Portal de clientes con módulos de tickets, recibos y servicios. |
-| [nomina-api](https://github.com/CodeToon12/nomina-api) | API REST de nóminas en Spring Boot: deducciones, ISR y horas extra. |
-| [verificador-identidad](https://github.com/CodeToon12/verificador-identidad) | Microservicio en Flask que valida identificaciones oficiales con OCR. |
-| [WebXR](https://github.com/CodeToon12/WebXR) | Experimento de realidad aumentada publicado en Unity WebGL. |
+| [portfolio](https://codetoon12.github.io/portfolio/) | Este sitio de portafolio: HTML, CSS y JavaScript puros, desplegado con GitHub Pages. |
 
 ## Experiencia
 
