@@ -13,6 +13,7 @@ Ingeniero en TI enfocado en convertir requerimientos en software que funciona: p
 - **Optimización de bases de datos** — PostgreSQL, SQL Server y MySQL que responden rápido aunque los datos crezcan.
 - **Automatización y CI/CD** — GitLab CI, GitHub Actions y Gitflow para entregar sin sustos.
 - **IA aplicada** — herramientas de apoyo para refactorización, pruebas y verificación de documentos.
+- **Conocimientos en IA** — manejo práctico de herramientas y modelos de IA: asistencia de desarrollo, refactorización, generación de pruebas y documentos, e integración de asistentes de IA en proyectos web.
 
 ## Stack
 
@@ -27,6 +28,7 @@ Ingeniero en TI enfocado en convertir requerimientos en software que funciona: p
 | --- | --- |
 | [nexo](https://github.com/CodeToon12/nexo) | Plataforma demo pública: asistente virtual con detección de intención, panel de analítica con gráficas, CRUD de clientes y API REST. Flask + SQLAlchemy, 16 pruebas y despliegue con Docker. |
 | [portfolio](https://codetoon12.github.io/portfolio/) | Este portafolio: HTML, CSS y JavaScript puros con estilo liquid glass y logo de marca propio, desplegado con GitHub Pages. |
+| [cat-pizz](https://github.com/CodeToon12/cat-pizz) | CAT-PIZZ: juego de pizza 3D en un solo archivo HTML con Three.js — pedidos, horno QTE y entrega animada. [Jugar aquí](https://codetoon12.github.io/cat-pizz/) |
 
 ## Experiencia
 
